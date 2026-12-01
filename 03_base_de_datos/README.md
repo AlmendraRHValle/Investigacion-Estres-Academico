@@ -1,4 +1,3 @@
-
 # 03. BASE DE DATOS
 
 ## 3.1. Presentación
