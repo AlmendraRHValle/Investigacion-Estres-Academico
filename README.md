@@ -11,7 +11,21 @@ Para el desarrollo del proyecto se empleará una base de datos simulada de 50 re
 
 Analizar el estrés académico, sus principales factores, manifestaciones y estrategias de afrontamiento en estudiantes universitarios mediante el procesamiento estadístico de datos simulados.
 
-## 3. Objetivos específicos
+## 3. Información del grupo
+
+- **Institución:** UNIVERSIDAD PRIVADA SAN JUAN BAUTISTA
+- **Curso:** SISTEMATIZACIÓN Y MÉTODOS ESTADÍSTICOS
+- **Docente:** SEGUNDO VICENTE CASTRO LOPÉZ
+- **Grupo:** GRUPO 10
+### Integrantes
+
+1. Aguilar ortega Melanie
+2. Hernández Valle Almendra Rubí
+3. Montano Hidalgo Gabriela Mercedes
+4. Montalvan Avila Jennifer Zeymayori
+5. Jennifer Sussan Olazabal Zumaeta
+
+## 4. Objetivos específicos
 
 - Identificar los principales factores académicos asociados al estrés.
 - Describir las manifestaciones físicas, psicológicas y conductuales.
@@ -20,7 +34,7 @@ Analizar el estrés académico, sus principales factores, manifestaciones y estr
 - Elaborar tablas y gráficos estadísticos.
 - Interpretar los resultados obtenidos.
 
-## 4. Metodología
+## 5. Metodología
 
 - Enfoque: cuantitativo.
 - Tipo de investigación: descriptivo.
@@ -31,26 +45,26 @@ Analizar el estrés académico, sus principales factores, manifestaciones y estr
 - Procesamiento de datos: Microsoft Excel.
 - Análisis: estadística descriptiva.
 
-## 5. Dimensiones de estudio
+## 6. Dimensiones de estudio
 
 1. Estresores académicos.
 2. Síntomas o reacciones.
 3. Estrategias de afrontamiento.
 
-## 6. Estructura del repositorio
+## 7. Estructura del repositorio
 
 - 01_protocolo
 - 02_instrumentos
 - 03_base_de_datos
 - 04_analisis_estadistico
 - 05_resultados
-- 06_informe_final
-- 07_referencias
+- 06_conclusiones_recomendaciones
+- 07_referencias_bibliograficas
 
-## 7. Consideraciones
+## 8. Consideraciones
 
 Los datos utilizados son simulados y no representan información recopilada de estudiantes reales. Su utilización tiene exclusivamente fines académicos y de aprendizaje estadístico.
 
-## 8. Estado del proyecto
+## 9. Estado del proyecto
 
 En desarrollo.
