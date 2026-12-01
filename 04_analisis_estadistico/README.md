@@ -162,69 +162,75 @@ Promedio = Suma de los valores / Número de registros.
 
 ## 4.8. Representación gráfica de los resultados
 
-Para complementar las tablas estadísticas se elaborarán representaciones gráficas que permitan visualizar de manera clara los resultados obtenidos en las tres dimensiones del cuestionario.
+Para complementar las tablas estadísticas, se presentan representaciones gráficas que permiten visualizar e interpretar los resultados obtenidos en las tres dimensiones del cuestionario.
 
-Los gráficos se desarrollarán utilizando Microsoft Excel, a partir de la información contenida en la base de datos simulada.
+Los gráficos fueron elaborados a partir de la información contenida en la base de datos simulada de 50 registros, utilizando procedimientos de estadística descriptiva.
 
 ### 4.8.1. Gráfico de estresores académicos
 
-Se elaborará un gráfico de barras para representar la distribución de las categorías de estresores académicos.
-
-Los resultados que se representarán son:
+El siguiente gráfico de barras representa la distribución de las categorías de estresores académicos identificadas en los 50 registros simulados.
 
 | Categoría | Frecuencia |
 |---|---:|
 | Bajo | 0 |
 | Moderado | 24 |
 | Alto | 26 |
+| **Total** | **50** |
 
-Este gráfico permitirá identificar visualmente la distribución de los niveles de estresores académicos en los 50 registros simulados.
+![Gráfico de estresores académicos](grafico_estresores.png)
+
+**Interpretación:** Se observa que el 52 % de los registros corresponde a la categoría alta de estresores académicos, mientras que el 48 % se encuentra en la categoría moderada. No se identificaron registros en la categoría baja.
 
 ### 4.8.2. Gráfico de síntomas o reacciones
 
-Se elaborará un gráfico circular para representar la distribución porcentual de las categorías de síntomas o reacciones.
-
-Los resultados que se representarán son:
+El siguiente gráfico circular representa la distribución porcentual de las categorías de síntomas o reacciones relacionadas con el estrés académico.
 
 | Categoría | Porcentaje |
 |---|---:|
 | Bajo | 10 % |
 | Moderado | 76 % |
 | Alto | 14 % |
+| **Total** | **100 %** |
 
-Esta representación permitirá observar la proporción de registros correspondiente a cada categoría.
+![Gráfico de síntomas o reacciones](grafico_sintomas.png)
+
+**Interpretación:** La mayor proporción de registros se concentra en la categoría moderada, con un 76 %. Por otro lado, el 14 % corresponde a la categoría alta y el 10 % a la categoría baja.
 
 ### 4.8.3. Gráfico de estrategias de afrontamiento
 
-Se elaborará un gráfico de barras comparativo para representar los promedios de las cuatro estrategias de afrontamiento.
+El siguiente gráfico de barras comparativo representa los promedios obtenidos en las cuatro estrategias de afrontamiento consideradas en el cuestionario.
 
-Se incluirán las siguientes variables:
+| Estrategia | Promedio |
+|---|---:|
+| Organización del tiempo | 3.74 |
+| Establecimiento de prioridades | 3.78 |
+| Búsqueda de apoyo | 3.40 |
+| Actividades de descanso | 3.72 |
 
-- Organización del tiempo: 3.74.
-- Establecimiento de prioridades: 3.78.
-- Búsqueda de apoyo: 3.40.
-- Actividades de descanso: 3.72.
+![Gráfico de estrategias de afrontamiento](grafico_afrontamiento.png)
 
-El gráfico permitirá comparar visualmente la frecuencia promedio de utilización de las estrategias consideradas en el cuestionario.
+**Interpretación:** El establecimiento de prioridades presenta el promedio más alto, con 3.78 puntos, seguido de la organización del tiempo, con 3.74 puntos. La búsqueda de apoyo presenta el promedio más bajo, con 3.40 puntos.
+
+Estos resultados permiten identificar las estrategias de afrontamiento más frecuentes dentro de los registros simulados.
 
 ### 4.8.4. Gráfico comparativo de las dimensiones principales
 
-Se elaborará un gráfico de barras para comparar los puntajes promedio de las dimensiones de estresores académicos y síntomas o reacciones.
-
-Los valores que se representarán son:
+El siguiente gráfico de barras compara los puntajes promedio obtenidos en las dimensiones de estresores académicos y síntomas o reacciones.
 
 | Dimensión | Puntaje promedio |
 |---|---:|
 | Estresores académicos | 15.32 |
 | Síntomas o reacciones | 13.12 |
 
-Esta representación permitirá identificar las diferencias descriptivas entre los puntajes promedio de ambas dimensiones.
+![Gráfico comparativo de las dimensiones](grafico_comparativo.png)
+
+**Interpretación:** El promedio de estresores académicos (15.32) es superior al promedio de síntomas o reacciones (13.12). Esta diferencia permite observar que, dentro de los registros simulados, los factores relacionados con las exigencias académicas presentan puntuaciones mayores que las manifestaciones consideradas en el cuestionario.
 
 ### Interpretación general de los gráficos
 
-Las representaciones gráficas facilitarán la comprensión de los resultados estadísticos, permitiendo identificar las categorías con mayor frecuencia, comparar los promedios y visualizar el comportamiento de las dimensiones evaluadas.
+Las representaciones gráficas facilitan la comprensión de los resultados estadísticos, permitiendo identificar las categorías con mayor frecuencia, comparar los promedios de las estrategias de afrontamiento y visualizar las diferencias entre las dimensiones evaluadas.
 
-Los gráficos complementarán la información presentada en las tablas y contribuirán a una mejor interpretación de los resultados de la simulación.
+En conjunto, los gráficos complementan las tablas estadísticas y contribuyen a una mejor interpretación de los resultados obtenidos mediante la simulación de datos.
 
 ## 4.9. Consideraciones sobre los resultados
 
