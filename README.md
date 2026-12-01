@@ -19,7 +19,7 @@ Analizar el estrés académico, sus principales factores, manifestaciones y estr
 - **Grupo:** GRUPO 10
 ### Integrantes
 
-1. Aguilar ortega Melanie
+1. Aguilar Ortega Melanie Naomi.
 2. Hernández Valle Almendra Rubí
 3. Montano Hidalgo Gabriela Mercedes
 4. Montalvan Avila Jennifer Zeymayori
