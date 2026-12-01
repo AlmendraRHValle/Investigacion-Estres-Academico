@@ -1,17 +1,17 @@
 
 # Investigación sobre el Estrés Académico en Estudiantes Universitarios
 
-## 1. Descripción del proyecto
+## 1. Descripción del proyecto.
 
 El presente proyecto tiene como finalidad analizar el estrés académico en estudiantes universitarios, identificando los principales factores que lo generan, sus manifestaciones y las estrategias de afrontamiento utilizadas.
 
 Para el desarrollo del proyecto se empleará una base de datos simulada de 50 registros, con fines exclusivamente académicos y de aprendizaje estadístico.
 
-## 2. Objetivo general
+## 2. Objetivo general.
 
 Analizar el estrés académico, sus principales factores, manifestaciones y estrategias de afrontamiento en estudiantes universitarios mediante el procesamiento estadístico de datos simulados.
 
-## 3. Información del grupo
+## 3. Información del grupo.
 
 - **Institución:** UNIVERSIDAD PRIVADA SAN JUAN BAUTISTA
 - **Curso:** SISTEMATIZACIÓN Y MÉTODOS ESTADÍSTICOS
@@ -22,10 +22,10 @@ Analizar el estrés académico, sus principales factores, manifestaciones y estr
 1. Aguilar Ortega Melanie Naomi.
 2. Hernández Valle Almendra Rubí
 3. Montano Hidalgo Gabriela Mercedes
-4. Montalvan Avila Jennifer Zeymayori
+4. Montalvan Avila Jennifer Zeymayori.
 5. Jennifer Sussan Olazabal Zumaeta
 
-## 4. Objetivos específicos
+## 4. Objetivos específicos.
 
 - Identificar los principales factores académicos asociados al estrés.
 - Describir las manifestaciones físicas, psicológicas y conductuales.
