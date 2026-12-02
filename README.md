@@ -60,6 +60,7 @@ Analizar el estrés académico, sus principales factores, manifestaciones y estr
 - 05_resultados
 - 06_conclusiones_recomendaciones
 - 07_referencias_bibliograficas
+- repositorios_complementarios
 
 ## 8. Consideraciones
 
@@ -67,4 +68,4 @@ Los datos utilizados son simulados y no representan información recopilada de e
 
 ## 9. Estado del proyecto
 
-En desarrollo.
+Completado
